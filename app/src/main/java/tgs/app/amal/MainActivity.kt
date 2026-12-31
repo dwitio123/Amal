@@ -16,6 +16,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import tgs.app.amal.ui.components.AmalBottomBar
 import tgs.app.amal.ui.components.AmalTab
+import tgs.app.amal.ui.screen.doa.DoaScreen
 import tgs.app.amal.ui.screen.home.HomeScreen
 import tgs.app.amal.ui.screen.home.components.AmalTopBar
 import tgs.app.amal.ui.screen.ibadah.IbadahScreen
@@ -58,6 +59,7 @@ internal fun AmalApp(initialTab: AmalTab = AmalTab.BERANDA) {
             when (selectedTab) {
                 AmalTab.BERANDA -> HomeScreen(modifier)
                 AmalTab.IBADAH -> IbadahScreen(modifier)
+                AmalTab.DOA_DZIKIR -> DoaScreen(modifier)
             }
         }
     }

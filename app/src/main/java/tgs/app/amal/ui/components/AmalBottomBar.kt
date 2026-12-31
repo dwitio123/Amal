@@ -25,7 +25,8 @@ import tgs.app.amal.ui.theme.TextSecondary
 
 enum class AmalTab(val title: String) {
     BERANDA("Beranda"),
-    IBADAH("Ibadah")
+    IBADAH("Ibadah"),
+    DOA_DZIKIR("Doa & Dzikir")
 }
 
 private data class BottomNavItem(
@@ -37,7 +38,7 @@ private data class BottomNavItem(
 private val items = listOf(
     BottomNavItem(AmalTab.BERANDA.title, Icons.Outlined.Home, AmalTab.BERANDA),
     BottomNavItem(AmalTab.IBADAH.title, Icons.Outlined.CalendarToday, AmalTab.IBADAH),
-    BottomNavItem("Doa & Dzikir", Icons.Outlined.FavoriteBorder),
+    BottomNavItem(AmalTab.DOA_DZIKIR.title, Icons.Outlined.FavoriteBorder, AmalTab.DOA_DZIKIR),
     BottomNavItem("Belajar", Icons.Outlined.MenuBook)
 )
 
