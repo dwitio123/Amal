@@ -29,7 +29,7 @@ import tgs.app.amal.ui.theme.Gold
 import tgs.app.amal.ui.theme.PrimaryGreen
 
 @Composable
-fun AmalTopBar() {
+fun AmalTopBar(title: String) {
     Box(
         modifier = Modifier
             .fillMaxWidth()
@@ -50,7 +50,7 @@ fun AmalTopBar() {
             )
 
             Text(
-                text = "Beranda",
+                text = title,
                 fontSize = 18.sp,
                 fontWeight = FontWeight.SemiBold,
                 color = PrimaryGreen
